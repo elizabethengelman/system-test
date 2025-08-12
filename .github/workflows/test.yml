@@ -90,7 +90,8 @@ on:
 
 env:
   SorobanExamplesGitHash: "main"
-  SorobanExamplesRepoURL: "https://github.com/stellar/soroban-examples.git"
+  # SorobanExamplesRepoURL: "https://github.com/stellar/soroban-examples.git"
+  SorobanExamplesRepoURL: "https://github.com/AhaLabs/soroban-examples/tree/update-wasm-target"
   # the target network under test
   TargetNetworkPassPhrase: "Standalone Network ; February 2017"
   TargetNetworkSecretKey: "SC5O7VZUXDJ6JBDSZ74DSERXL7W3Y5LTOAMRF7RQRL3TAGAPS7LUVG3L"
